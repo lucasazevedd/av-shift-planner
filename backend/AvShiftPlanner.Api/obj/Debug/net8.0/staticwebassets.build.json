@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "XfNxRWYU3wGvoxy+aePVGZFzwgqECOAEfGH3EIhHtxY=",
+  "Source": "AvShiftPlanner.Api",
+  "BasePath": "_content/AvShiftPlanner.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
